@@ -4,7 +4,7 @@ Tracking file for the twice-weekly SEO article production process. Read this
 file at the start of every content-production run to see what's published,
 what's queued, and what needs review before it's built.
 
-Last updated: 2026-09-19
+Last updated: 2026-12-07
 
 ## Cadence & process
 
@@ -122,6 +122,12 @@ Last updated: 2026-09-19
 |---|---|---|
 | What to do when filing a Poly-B insurance claim in Calgary | `/poly-b-insurance-claim-calgary/` | Built from fresh keyword research (queue had been empty since 2026-08-28) after checking demand/competitor signals: confirmed real search/content pattern via a direct competitor page (Urban Piping's "Mastering Home Insurance Claims for Poly B Plumbing Issues", separate from their general insurance-coverage page — validating that "will this be covered" and "how do I actually file and win a claim" are genuinely distinct content types). Verified no overlap by reading `/poly-b-home-insurance-alberta/` (covers coverage/underwriting Q&A, not claims procedure) and `/poly-b-emergency-leak-repair-calgary/` (covers the first-10-minutes shutdown steps, with only one brief FAQ item on claims) in full before writing — this page is the distinct procedural layer: what to document, what to keep as evidence, what an adjuster asks for, and how a repipe's permit/invoice factors into the claim. Fact-checked via WebSearch/WebFetch against BrokerLink, Promutuel Insurance, and RBC Insurance: confirmed the standard Canadian "sudden and accidental" vs. "gradual" water damage distinction, and the standard claim-filing steps (photograph before cleanup, keep the failed part as evidence, notify insurer promptly, mitigate further damage without over-cleaning, keep all receipts). Did not claim insurers treat Poly-B claims differently as a documented policy — framed as "some adjusters may ask more questions" since no source confirmed a formal Poly-B-specific claims policy. Reused `hero-insurance.jpg` (a homeowner reviewing paperwork and a laptop at a kitchen table, verified by viewing the actual image — second use of this file, first was `/poly-b-home-insurance-alberta/`) since no claims-specific photo exists. Linked to the emergency-leak-repair, home-insurance, and replacement-cost pages from the body.
 
+## Week 8 articles (published 2026-12-07)
+
+| Topic | URL | Notes |
+|---|---|---|
+| Poly-B repiping for Calgary purpose-built rental apartment buildings | `/poly-b-apartment-building-repiping-calgary/` | Queue status on arrival: the only queued item (financing/payment-plans, see Queued topics) was still blocked pending the site owner confirming real financing terms — writing it without those figures would mean inventing rates, which fact-check discipline forbids. Rather than run a fresh keyword-research pass unattended (no user present this run to approve a new batch) or invent a topic, re-examined the flagged overlap-risk list for a topic with a genuinely distinct, already-identified angle. "Poly-B and multi-family/apartment buildings" had one: a 2026-08-25 note had already flagged "purpose-built rental apartment blocks under single commercial ownership" as distinct from the condo page, but unverified. Read `/poly-b-condo-repiping-calgary/` in full and confirmed it is built entirely around condo/strata governance (board votes, bylaws, reserve funds, individual unit ownership) — it does not address a single-owner commercial rental building. Also read `/poly-b-landlord-rental-obligations-alberta/` in full to confirm it's scoped to a single rental unit/household, not building-wide, multi-tenant coordination. This page is the distinct angle: no condo board, a single owner/management company decision, but building-scale tenant coordination that a single-unit landlord page doesn't cover. Fact-checked via WebSearch/WebFetch against alberta.ca ("During a tenancy"): confirmed Alberta's Residential Tenancies Act requires landlords to give at least 24 hours' written notice before entering a unit for repairs (verbal/written tenant consent can waive this; no notice needed in a genuine emergency) — this is a new factual claim for the site, verified directly against the official source rather than reused from the existing landlord page's already-cited RTA facts (habitability standard, 24h/7-14 day repair-timeline benchmarks), which were reused as-is since already verified in an earlier run. Did not find a source specifically addressing commercial multi-family property insurance and Poly-B, so that section is framed conditionally ("check with your own insurer") with no specific claim, consistent with how the condo and landlord pages already handle their own insurance sections. Reused `hero-condo.jpg` (3rd use — a multi-unit townhouse/rental development with the Calgary skyline, re-viewed directly as an image to confirm it still reads honestly as a multi-unit rental building, not as a condo-specific or single-house image) since no apartment-building-specific photo exists. Linked to the condo-repiping, landlord-rental-obligations, home-insurance, and replacement-cost pages from the body. Verified the pushed file's byte size matched the local source exactly (19,134 bytes) before updating sitemap/backlog. |
+
 ## Queued topics
 
 The queue that was refreshed on 2026-08-25 (7 topics) was fully resolved as of
@@ -198,27 +204,34 @@ first or fold into the existing page instead.
 (Cost by home size / square footage breakdown was resolved 2026-09-19 —
 see Queued topics above — and removed from this list.)
 
+(Poly-B and multi-family/apartment buildings was resolved 2026-12-07 —
+built as `/poly-b-apartment-building-repiping-calgary/`, see Week 8 above
+— and removed from this list. The condo-governed angle stays owned by
+`poly-b-condo-repiping-calgary/`; a future "purpose-built rental
+apartment buildings" topic would now be the overlap risk, not the other
+way around.)
+
 - **Poly-B pipe recalls / class-action Canada (revisited)** — overlaps
   `poly-b-lawsuit-history-canada/` directly. Skip unless a genuinely new
   angle emerges (e.g. a new recall or settlement).
 - **Poly-B vs. copper corrosion comparison** — overlaps
   `poly-b-vs-pex-vs-copper/`. Skip unless reframed around a narrow
   sub-question that page doesn't answer.
-- **Poly-B and multi-family/apartment buildings** — overlaps
-  `poly-b-condo-repiping-calgary/` directly (confirmed 2026-08-25 by
-  reading the full page — it already covers multi-unit buildings, board
-  process, and financing in depth). Skip unless a genuinely distinct
-  angle emerges (e.g. purpose-built rental apartment blocks under single
-  commercial ownership, which the condo page doesn't address).
 
 ## Notes for the next scheduled run
 
-- **One topic queued (financing/payment-plans), pending a fact-check
-  blocker** — see Queued topics above. It needs the site owner to confirm
-  what financing programs/terms the business actually offers before it can
-  be written without inventing rates or programs. If that isn't resolved in
-  time for the next scheduled run, run a fresh keyword-research pass per
-  `scoring-formula.md` instead of guessing at financing terms.
+- **Queue is effectively empty again as of 2026-12-07.** The one queued
+  topic (financing/payment-plans) is still blocked on the same fact-check
+  gap as before — see Queued topics above; it still needs the site owner
+  to confirm actual financing programs/terms before it can be written
+  without inventing rates. This run used the gap between 2026-09-19 and
+  2026-12-07 (no runs appear to have fired in between — worth the site
+  owner double-checking the scheduled task is still enabled/firing twice
+  weekly) to resolve a flagged overlap-risk topic with an already-verified
+  distinct angle instead of inventing a new one or guessing at financing
+  terms — see Week 8 above. **Next run:** if the financing terms still
+  aren't confirmed, run a fresh keyword-research pass per
+  `scoring-formula.md` rather than leaving the queue empty again.
 - Business NAP, phone number, and license/insurance details throughout the
   site are still placeholders — do not remove the placeholder notes when
   editing pages; that's a real-business-info task for the site owner, not
@@ -227,13 +240,15 @@ see Queued topics above — and removed from this list.)
   `hero-warning-signs.jpg` (communities), `hero-insurance.jpg`
   (mortgage/refinance, and reused a 2nd time 2026-09-19 for the insurance
   claims page), `hero-about.jpg` (choosing-plumber), `hero-condo.jpg`
-  (landlord/rental), `hero-emergency.jpg` (frozen pipes), `hero-pillar.jpg`
+  (landlord/rental, reused a 3rd time 2026-12-07 for the apartment-building
+  page), `hero-emergency.jpg` (frozen pipes), `hero-pillar.jpg`
   (DIY replacement), `hero-lawsuit.jpg` (galvanized comparison, reused from
   its original lawsuit-history page). Every image in `/images/` has now
-  been used at least once; future topics will need to reuse an image a
-  second (or third) time (verify by viewing the actual file for an honest
-  alt-text match, as done throughout this run) or a dedicated photo would
-  need to be commissioned once the backlog grows further.
+  been used at least once, several more than once; future topics will need
+  to reuse an image a second or third time (verify by viewing the actual
+  file for an honest alt-text match, as done throughout this run) or a
+  dedicated photo would need to be commissioned once the backlog grows
+  further.
 - Note (2026-08-21 run): outbound WebFetch calls started failing partway
   through fact-checking with `PROVENANCE_REQUIRED` (a permission gate that
   needs a user to approve, unavailable in this unattended scheduled run).
